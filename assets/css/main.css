@@ -3276,16 +3276,16 @@ input, select, textarea {
 		@media screen and (orientation: portrait) {
 
 			#wrapper > .bg {
-				background-size: auto,								auto,														auto 175%;
+				background-size: auto,								auto,														130% auto ; /*MB:auto 175%*/
 			}
 
 		}
 
 /* Intro */
 
-	#intro {
+#intro {
 		color: #ffffff;
-		padding: 8rem 4rem 6rem 4rem ;
+		padding: 5rem 4rem 3rem 4rem; /*8rem 4rem 6rem 4rem ;*/
 		-moz-align-items: center;
 		-webkit-align-items: center;
 		-ms-align-items: center;
@@ -3301,7 +3301,7 @@ input, select, textarea {
 		-moz-justify-content: -moz-flex-end;
 		-webkit-justify-content: -webkit-flex-end;
 		-ms-justify-content: -ms-flex-end;
-		justify-content: flex-end;
+		justify-content: center;/*MB:flex-end*/
 		-moz-transition: opacity 1s ease, -moz-transform 1s ease;
 		-webkit-transition: opacity 1s ease, -webkit-transform 1s ease;
 		-ms-transition: opacity 1s ease, -ms-transform 1s ease;
@@ -3310,7 +3310,7 @@ input, select, textarea {
 		cursor: default;
 		text-align: center;
 		z-index: 1;
-		min-height: 100vh;
+		min-height: clamp(400px, 56vw, 100vh); /* MB:56vw;100vh*/
 	}
 
 		#intro input, #intro select, #intro textarea {
@@ -3452,8 +3452,8 @@ input, select, textarea {
 		@media screen and (max-width: 980px) {
 
 			#intro {
-				padding: 4rem 4rem 2rem 4rem ;
-				min-height: 90vh;
+				padding: 3rem 2rem 1rem 2rem* ;
+				min-height: 56vw;/*90vh*/
 			}
 
 				#intro p br {
@@ -3465,12 +3465,18 @@ input, select, textarea {
 				}
 
 		}
+		@media screen and (orientation: portrait) {
+			#intro {
+				padding: 3rem 2rem 1rem 2rem;
+				min-height: 73vw;  37vh;80vh
+			}
+		}
 
 		@media screen and (max-width: 736px) {
 
 			#intro {
-				padding: 3rem 2rem 1rem 2rem ;
-				min-height: 80vh;
+				padding: 3rem 2rem 1rem 2rem; 
+				min-height: 73vw;  37vh;80vh
 			}
 
 				#intro h1 {
@@ -4732,6 +4738,3 @@ input, select, textarea {
 
 	padding-top: 1.5rem;
 }
-
-
-
